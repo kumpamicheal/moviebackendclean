@@ -1,0 +1,6 @@
+name = "movie-backend"
+main = "server.js"# or the entry file of your backend
+compatibility_date = "2025-12-24"
+
+[vars]
+CF_API_TOKEN = "${CF_API_TOKEN}"
