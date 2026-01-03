@@ -1,9 +1,9 @@
-// backend/routes/s3Upload.js
 import express from "express";
-import { getUploadUrl } from "../controllers/r2UploadController.js";
+import { getAllSeries } from "../controllers/seriesController.js";
 
 const router = express.Router();
 
-router.get("/upload-url", getUploadUrl);
+// GET paginated series from R2
+router.get("/", getAllSeries);
 
 export default router;
